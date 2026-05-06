@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://george-angheluta.dev/sitemap.xml
